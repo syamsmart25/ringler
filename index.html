@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ringler</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+    <div class="attorney-page-banner-sec">
+        <div class="container">
+            <div class="attorney-bnr-blk">
+                <div class="attorney-bnr-lft">
+                    <h1><strong>Frequently asked questions</strong> about Structured Settlements</h1>
+                </div>
+                <div class="attorney-bnr-rt">
+                    <img src="./attorney-page-banner-img.webp" alt="Frequently asked questions about Structured Settlements" width="653" height="713">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="attorney-page-faqs-sec">
+        <div class="container">
+            <div class="inn-prfle accordion">
+                <div class="accordion-section" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="accordion-heading" itemprop="name">how does a structured settlement improve my client's outcomes?</div>
+                    <div class="accordion-section-content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <div itemprop="text">The earlier a structured settlement consultant for plaintiff attorneys gets involved, the more strategic options you have. Early planning improves financial modeling, supports smoother negotiations, and strengthens your position. Ringler works with you without disrupting your legal strategy.</div>
+                    </div>
+                </div>
+                <div class="accordion-section accordien-active" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="accordion-heading" itemprop="name">When should I involve a structured settlement consultant in a case?</div>
+                    <div class="accordion-section-content"  itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <div itemprop="text">The earlier a structured settlement consultant for plaintiff attorneys gets involved, the more strategic options you have. Early planning improves financial modeling, supports smoother negotiations, and strengthens your position. Ringler works with you without disrupting your legal strategy. </div>
+                    </div>
+                </div>
+                <div class="accordion-section" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="accordion-heading" itemprop="name">Can structured settlements help with attorney fee deferral planning?</div>
+                    <div class="accordion-section-content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <div itemprop="text">The earlier a structured settlement consultant for plaintiff attorneys gets involved, the more strategic options you have. Early planning improves financial modeling, supports smoother negotiations, and strengthens your position. Ringler works with you without disrupting your legal strategy. </div>
+                    </div>
+                </div>
+                <div class="accordion-section" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="accordion-heading" itemprop="name">How do structured settlements support settlement tax compliance?</div>
+                    <div class="accordion-section-content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <div itemprop="text">The earlier a structured settlement consultant for plaintiff attorneys gets involved, the more strategic options you have. Early planning improves financial modeling, supports smoother negotiations, and strengthens your position. Ringler works with you without disrupting your legal strategy. </div>
+                    </div>
+                </div>
+                <div class="accordion-section" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="accordion-heading" itemprop="name">How do structured settlements help streamline the settlement process? </div>
+                    <div class="accordion-section-content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <div itemprop="text">The earlier a structured settlement consultant for plaintiff attorneys gets involved, the more strategic options you have. Early planning improves financial modeling, supports smoother negotiations, and strengthens your position. Ringler works with you without disrupting your legal strategy. </div>
+                    </div>
+                </div>
+                <div class="accordion-section" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="accordion-heading" itemprop="name">What types of cases benefit most from structured settlement planning?</div>
+                    <div class="accordion-section-content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <div itemprop="text">The earlier a structured settlement consultant for plaintiff attorneys gets involved, the more strategic options you have. Early planning improves financial modeling, supports smoother negotiations, and strengthens your position. Ringler works with you without disrupting your legal strategy. </div>
+                    </div>
+                </div>
+                <div class="accordion-section last-child" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <div class="accordion-heading" itemprop="name">How does working with Ringler support my practice? </div>
+                    <div class="accordion-section-content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <div itemprop="text">The earlier a structured settlement consultant for plaintiff attorneys gets involved, the more strategic options you have. Early planning improves financial modeling, supports smoother negotiations, and strengthens your position. Ringler works with you without disrupting your legal strategy. </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script>
+        const accordionSections = document.querySelectorAll('.accordion-section');
+        accordionSections.forEach(section => {
+            section.addEventListener('click', () => {
+                accordionSections.forEach(otherSection => {
+                    if (otherSection!== section) {
+                        otherSection.classList.remove('accordien-active');
+                    }
+                });
+                section.classList.toggle('accordien-active');
+            });
+        });
+    </script> 
+
+</body>
+</html>

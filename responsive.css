@@ -1,0 +1,111 @@
+@media screen and (max-width: 1680px){
+ 
+.container{max-width: 1450px;}
+ 
+}
+@media screen and (max-width: 1550px){
+ 
+.container{max-width: 1350px;}
+.attorney-page-banner-sec {padding: 200px 0 80px;}
+.attorney-page-faqs-sec {padding: 83px 0;}
+.attorney-bnr-lft h1 {font-size: 75px;letter-spacing: 6.3px;line-height: 1.065;padding: 27px 0 25px;}
+.accordion-section .accordion-heading {font-size: 29px;}
+.accordion-section {padding: 37px 93px 29px 80px;}
+.accordion-section::before {left: 27px;top: 26px;font-size: 32px;}
+.accordion-section.accordien-active {padding: 37px 148px 34px 80px;margin: -1px 0 25px;}
+.accordion-section.accordien-active .accordion-heading::before {top: -10px;right: -116px;}
+.accordion-section.accordien-active .accordion-heading {margin-bottom: 15px;}
+.accordion-section-content {font-size: 23px;line-height: 1.65;}
+}
+@media screen and (max-width: 1440px){
+ 
+.container{max-width: 1250px;}
+.attorney-page-banner-sec {padding: 195px 0 70px;}
+.attorney-page-faqs-sec {padding: 75px 0;}
+.attorney-bnr-lft h1 {font-size: 70px;letter-spacing: 6px;line-height: 1.02;padding: 25px 0 23px;}
+.attorney-bnr-lft h1 strong {letter-spacing: 5.0px;}
+.accordion-section {padding: 33px 84px 27px 75px;}
+.accordion-section .accordion-heading {font-size: 26px;}
+.accordion-section::before {left: 27px;top: 23px;font-size: 28px;}
+.accordion-section.accordien-active {padding: 33px 139px 31px 75px;margin: -1px 0 20px;}
+.accordion-section-content {font-size: 21px;line-height: 1.55;}
+.accordion-section .accordion-heading::before {transform: scale(0.9);top: -18px;right: -62px;}
+.accordion-section.accordien-active .accordion-heading::before {top: -11px;right: -110px;}
+ 
+}
+@media screen and (max-width: 1366px){
+ 
+.container{max-width: 1150px;}
+.attorney-page-banner-sec {padding: 165px 0 60px;}
+.attorney-page-faqs-sec {padding: 65px 0;}
+.attorney-bnr-lft h1 {font-size: 64px;letter-spacing: 5.5px;line-height: 1;padding: 23px 0 21px;}
+.attorney-bnr-lft h1 strong {letter-spacing: 4.5px;}
+.accordion-section .accordion-heading {font-size: 24px;}
+.accordion-section {padding: 30px 72px 25px 70px;}
+.accordion-section.accordien-active .accordion-heading {margin-bottom: 10px;}
+.accordion-section-content {font-size: 20px;line-height: 1.5;}
+.accordion-section::before {left: 26px;top: 22px;font-size: 26px;}
+.accordion-section.accordien-active {padding: 30px 123px 28px 70px;margin: -1px 0 20px;}
+.accordion-section.accordien-active .accordion-heading::before {top: -10px;right: -102px;}
+.accordion-section .accordion-heading::before {transform: scale(0.8);top: -19px;right: -59px;}
+}
+@media screen and (max-width: 1280px){
+ 
+.container{max-width: 960px;}
+.attorney-page-banner-sec {padding: 160px 0 50px;}
+.attorney-page-faqs-sec {padding: 55px 0;}
+.attorney-bnr-lft h1 {font-size: 53px;letter-spacing: 5.0px;line-height: 1;padding: 20px 0 18px;}
+.attorney-bnr-lft h1 strong {letter-spacing: 4.0px;}
+.accordion-section {padding: 25px 59px 20px 50px;}
+.accordion-section .accordion-heading {font-size: 20px;}
+.accordion-section::before {left: 15px;top: 17px;font-size: 23px;}
+.accordion-section .accordion-heading::before {transform: scale(0.7);top: -22px;right: -45px;}
+.accordion-section.accordien-active .accordion-heading {margin-bottom: 4px;}
+.accordion-section.accordien-active {padding: 25px 101px 25px 50px;margin: -1px 0 15px;}
+.accordion-section-content {font-size: 17px;letter-spacing: 0px;}
+.accordion-section.accordien-active .accordion-heading::before {top: -12px;right: -82px;}
+}
+@media screen and (max-width: 1024px){
+ 
+.container{max-width: 720px;}
+.attorney-page-banner-sec {padding: 155px 0 40px;}
+.attorney-page-faqs-sec {padding: 45px 0;}
+.attorney-bnr-blk {flex-direction: column-reverse;justify-content: center;gap: 30px;}
+.attorney-bnr-rt {width: 100%;max-width: 300px;}
+.attorney-bnr-lft {width: 100%;text-align: center;}
+.attorney-bnr-lft h1 {font-size: 40px;padding: 16px 0 16px;}
+.accordion-section {padding: 20px 43px 18px 40px;}
+.accordion-section .accordion-heading {font-size: 18px;}
+.accordion-section::before {left: 9px;top: 14px;font-size: 20px;}
+.accordion-section-content {font-size: 16px;}
+.accordion-section.accordien-active {padding: 21px 67px 21px 40px;margin: -1px 0 10px;}
+.accordion-section.accordien-active .accordion-heading::before {top: -15px;right: -59px;}
+.accordion-section .accordion-heading::before {transform: scale(0.6);top: -19px;right: -42px;}
+}
+@media screen and (max-width: 768px){
+ 
+.container{max-width: 100%;padding: 0 10px;}
+.attorney-page-banner-sec {padding: 150px 0 30px;}
+.attorney-page-faqs-sec {padding: 40px 0;}
+.attorney-bnr-blk {gap: 20px;}
+.attorney-bnr-lft h1 {font-size: 30px;padding: 13px 0 13px;}
+.accordion-section {padding: 16px 40px 16px 37px;}
+.accordion-section .accordion-heading {font-size: 17px;}
+.accordion-section::before {left: 7px;top: 10px;font-size: 19px;}
+.accordion-section.accordien-active {padding: 17px 49px 16px 37px;margin: -1px 0 5px;}
+.accordion-section .accordion-heading::before {transform: scale(0.5);top: -21px;right: -44px;}
+.accordion-section.accordien-active .accordion-heading::before {top: -11px;right: -48px;}
+.accordion-section-content {font-size: 15px;}
+}
+@media screen and (max-width: 480px){
+.attorney-page-banner-sec {padding: 145px 0 25px;}
+.attorney-page-faqs-sec {padding: 35px 0;}
+.attorney-bnr-blk {gap: 15px;}
+.attorney-bnr-lft h1 {font-size: 20px;padding: 10px 0 10px;}
+.accordion-section {padding: 13px 35px 13px 33px;}
+.accordion-section .accordion-heading {font-size: 16px;}
+.accordion-section::before {left: 3px;top: 8px;font-size: 17px;}
+.accordion-section.accordien-active {padding: 15px 35px 14px 33px;margin: -1px 0 3px;}
+.accordion-section-content {font-size: 14px;}
+.accordion-section.accordien-active .accordion-heading::before {top: -13px;right: -42px;}
+}

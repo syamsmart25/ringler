@@ -1,0 +1,347 @@
+    @font-face {
+    font-family: 'ITC Berkeley Oldstyle Std';
+    src: url('BerkeleyStd-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'ITC Berkeley Oldstyle Std';
+    src: url('BerkeleyStd-Bold.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'ITC Berkeley Oldstyle Std';
+    src: url('BerkeleyStd-Book.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'ITC Berkeley Oldstyle Std';
+    src: url('BerkeleyStd-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+/* noto-sans-100 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 100;
+    src: url('noto-sans-v42-latin-100.woff2') format('woff2');
+}
+/* noto-sans-200 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 200;
+    src: url('noto-sans-v42-latin-200.woff2') format('woff2');
+}
+/* noto-sans-300 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 300;
+    src: url('noto-sans-v42-latin-300.woff2') format('woff2');
+}
+/* noto-sans-regular - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('noto-sans-v42-latin-regular.woff2') format('woff2');
+}
+/* noto-sans-500 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 500;
+    src: url('noto-sans-v42-latin-500.woff2') format('woff2');
+}
+/* noto-sans-600 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 600;
+    src: url('noto-sans-v42-latin-600.woff2') format('woff2');
+}
+/* noto-sans-700 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 700;
+    src: url('noto-sans-v42-latin-700.woff2') format('woff2');
+}
+/* noto-sans-800 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 800;
+    src: url('noto-sans-v42-latin-800.woff2') format('woff2');
+}
+/* noto-sans-900 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 900;
+    src: url('noto-sans-v42-latin-900.woff2') format('woff2');
+}
+/* jost-100 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 100;
+    src: url('jost-v20-latin-100.woff2') format('woff2');
+}
+/* jost-200 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 200;
+    src: url('jost-v20-latin-200.woff2') format('woff2');
+}
+/* jost-300 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 300;
+    src: url('jost-v20-latin-300.woff2') format('woff2');
+}
+/* jost-regular - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 400;
+    src: url('jost-v20-latin-regular.woff2') format('woff2');
+}
+/* jost-500 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 500;
+    src: url('jost-v20-latin-500.woff2') format('woff2');
+}
+/* jost-600 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 600;
+    src: url('jost-v20-latin-600.woff2') format('woff2');
+}
+/* jost-700 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 700;
+    src: url('jost-v20-latin-700.woff2') format('woff2');
+}
+/* jost-800 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 800;
+    src: url('jost-v20-latin-800.woff2') format('woff2');
+}
+/* jost-900 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 900;
+    src: url('jost-v20-latin-900.woff2') format('woff2');
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+.container{
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.attorney-page-banner-sec{
+    padding: 252px 0 105px;
+    background-color: #000000CC;
+}
+.attorney-bnr-blk{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.attorney-bnr-lft{
+    width: 42.9%;
+}
+.attorney-bnr-rt{
+    width: 47.4%;
+    clip-path: polygon(86% 0, 100% 17%, 100% 100%, 0 100%, 0 0);
+}
+.attorney-bnr-lft h1{
+    font-size: 80px;
+    font-family: 'ITC Berkeley Oldstyle Std';
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 6.40px;
+    line-height: 1.075;
+    padding: 29px 0 27px;
+    text-transform: uppercase;
+    border-top: 2px solid #D9D9D9;
+    border-bottom: 2px solid #D9D9D9;
+}
+.attorney-bnr-lft h1 strong{
+  color: #e68524;
+  letter-spacing: 5.12px;
+  display: block;
+}
+
+/* attorney-page-faqs-sec */
+
+.attorney-page-faqs-sec{
+    padding: 89px 0;
+    background-color: #000;
+}
+.inn-prfle{
+    counter-reset: my-counter;
+}
+.accordion-section{
+    padding: 39px 100px 31px 85px;
+    position: relative;
+
+}
+.accordion-section::before{
+    counter-increment: my-counter;
+    content: counter(my-counter, decimal-leading-zero);
+    position: absolute;
+    left: 28px;
+    top: 28px;
+    font-size: 35px;
+    font-family: 'Jost';
+    font-weight: 400;
+    color: #E68524;   
+}
+.accordion-section::after{
+    content: "";
+    position: absolute;
+    background-color: #999999;
+    width: 100%;
+    height: 1px;
+    bottom: 0;
+    right: 0;
+}
+.accordion-section-content {
+    /* height: 0;
+    visibility: hidden; */
+    display: none;
+    transition: all 0.3s ease-in-out 0s;
+    font-family: 'Jost';
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.75;
+    letter-spacing: -0.25px;
+    color: #ffffff;
+}
+.accordion-section.accordien-active .accordion-section-content {
+    /* height: auto; */
+    /* visibility: visible; */
+    display: block;
+}
+.accordion-section .accordion-heading {
+    font-family: 'ITC Berkeley Oldstyle Std';
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 30px;
+    line-height: 1.1;
+    letter-spacing: 1.50px;
+    text-transform: uppercase;
+    cursor: pointer;
+    position: relative;
+}
+.accordion-section .accordion-heading::before{
+    content: "";
+    position: absolute;
+    background: url(./down-arrow.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 60px;
+    height: 60px;
+    top: -15px;
+    right: -68px;
+}
+.accordion-section.accordien-active .accordion-heading::before{
+    background: url(./top-arrow.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 45px;
+    height: 45px;
+    top: -15px;
+    right: -150px;
+}
+.accordion-section.accordien-active .accordion-heading {
+    margin-bottom: 20px;
+    font-weight: 700;
+    background: -webkit-linear-gradient(0deg, rgb(230, 133, 36) 9%, rgb(252, 197, 93) 100%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.accordion-section.accordien-active{
+    /* background: url(./faqs-actv-bg.webp);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-color: #000; */
+background-color: #000;
+background: linear-gradient(180deg, rgba(255, 255, 255, 0.3) 53.33%, rgba(153, 153, 153, 0.21) 109.18%);
+border: 1px solid #FFFFFF;
+box-shadow: 0px 1px 9px rgba(0, 0, 0, 0.14), inset 0px 2px 1px rgba(255, 255, 255, 0.2);
+backdrop-filter: blur(2.5px);
+border-radius: 45px 0 45px 0;
+    padding: 45px 190px 37px 85px;
+    margin: 0 0 30px;
+}
+.accordion-section.accordien-active.accordion-section::before{
+    color: #FFFFFF;
+}
+.accordion-section.accordien-active.accordion-section::after{
+    display: none;
+}
+.last-child.accordion-section::after{
+    display: none;
+}
+
+.accordion-section:has(+ .accordien-active)::after {
+    display: none;
+}
+
+
+
+
+
+
+
+
